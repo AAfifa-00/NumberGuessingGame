@@ -1,0 +1,76 @@
+body{
+    background: rgb(250, 255, 151);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    margin: 0;
+}
+
+.game-box{
+    width: 320px;
+    padding: 30px;
+    background: white;
+    border: rgb(2, 42, 95) 12px solid;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 10px 10px rgb(108, 167, 219) ;
+}
+
+#gameTitle{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#message{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+.customBtn{
+    width: 50%;
+    height: 50px;
+    display: center;
+    gap: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    margin: 8px auto;
+    border: rgb(19, 2, 41) solid;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(253, 245, 195);
+    background-color: rgb(2, 42, 95);
+    cursor: pointer;
+    border-radius: 8px ;
+    transition: background-color 0.2s ease;
+}
+
+.customBtn:hover{
+    background-color: rgb(63, 133, 245) ;
+}
+.customBtn:hover .bigText{
+    color: rgb(81, 49, 5);;
+}
+.customBtn:hover .smallText{
+    color:  rgb(233, 230, 141);
+}
+
+
+.bigText{
+    position: relative;
+    display: center;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    transition: color 0.2s ease;
+}
+
+.smallText{
+    font-size: 12px;
+    color: rgb(231, 166, 27);
+    text-align: center;
+    display: center;
+    transition: color 0.2s ease;
+}
+
